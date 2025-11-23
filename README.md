@@ -9,7 +9,7 @@ Este portfólio documenta minha jornada de aprendizado em Python através do cur
 🚀 Demonstração
 🔗 Acesse o Site Aqui
 
-![Preview do Site](https://via.placeholder.com/800x400/306998/FFFFFF?text=Portfólio+Python+-+Start+ Programa%C3%A7%C3%A3o)
+![Preview do Site]([https://via.placeholder.com/800x400/306998/FFFFFF?text=Portfólio+Python+-+Start+ Programa%C3%A7%C3%A3o](https://jogador2108.github.io/Site-Profissional-para-GitHub---Portf-lio-Python/)
 
 📖 Estrutura do Aprendizado
 Aula 1 - Introdução ao Python
